@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a year</title>
+<link rel="icon" type="image/png" href="./star.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Courier+Prime&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- PASSCODE SCREEN -->
+<div id="lock" role="dialog" aria-modal="true" aria-labelledby="lTitle">
+  <span class="sp s1"></span><span class="sp s2"></span><span class="sp s3"></span>
+  <div class="lcard" id="lcard">
+    <div class="lleft">
+      <div class="frame">
+        <div class="scal" id="scal"></div>
+        <div class="lphoto"><img id="lPhoto" alt=""></div>
+      </div>
+    </div>
+    <div class="lright">
+      <div class="ltitle" id="lTitle"></div>
+      <p class="lhint" id="lHint"></p>
+      <div class="boxes" id="boxes"></div>
+      <div class="keys" id="keys"></div>
+      <p class="lmsg" id="lMsg" role="status"></p>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#cal">Calendar</a>
+  <a href="#finale">Letter</a>
+  <a href="#receipt">Receipt</a>
+</nav>
+<div id="dots">
+  <a href="#home" aria-label="Home"></a>
+  <a href="#cal" aria-label="Calendar"></a>
+  <a href="#finale" aria-label="Letter"></a>
+  <a href="#receipt" aria-label="Receipt"></a>
+</div>
+
+<!-- HERO: one photo in the middle, film rolls of your pics on top and bottom -->
+<section id="home">
+  <div class="film top"><div class="reel" id="reelT"></div></div>
+  <div class="heroMid">
+    <div>
+      <h1 id="hTitle"></h1>
+      <p id="hText"></p>
+      <a class="cue" href="#cal" id="hCue"></a>
+      <div class="song mini" id="hPlayer"></div>
+    </div>
+    <div class="heroPhoto"><img id="hPhoto" alt="Us"></div>
+  </div>
+  <div class="film bot"><div class="reel" id="reelB"></div></div>
+</section>
+
+<!-- CALENDAR -->
+<section id="cal">
+  <h2 id="calTitle"></h2>
+
+  <div id="book">
+    <div class="tabs" id="tabs"></div>
+    <div class="spread">
+      <div class="pg l" id="pics"></div>
+      <div class="pg r"><h3 id="mName"></h3><div id="mLetter"></div></div>
+    </div>
+    <div class="ctl">
+      <button class="ghost" id="back">Back to calendar</button>
+
+      <!-- music player: spinning record with the 12 months around it -->
+      <div class="song">
+        <div class="deck">
+          <div class="ring" id="ring"></div>
+          <div class="disc" id="disc"><div class="lab" id="discLab"></div></div>
+          <div class="arm"></div>
+        </div>
+        <div class="songText">
+          <span id="songName"></span>
+          <button class="ghost pbtn" id="playBtn">Pause</button>
+        </div>
+      </div>
+
+      <div><button class="ghost" id="prev">Previous</button> <button id="next">Next</button></div>
+    </div>
+  </div>
+
+  <div id="grid"></div>
+  <div class="legend" id="legend"></div>
+</section>
+
+<!-- FINAL LETTER -->
+<section id="finale">
+  <h2 id="fTitle"></h2>
+  <div class="paper" id="fText"></div>
+  <div class="song mini" id="fPlayer"></div>
+</section>
+
+<!-- RECEIPT -->
+<section id="receipt">
+  <div class="film top"><div class="reel" id="reelT2"></div></div>
+  <div class="recMid">
+    <h2 id="rTitle"></h2>
+    <div class="wrap">
+      <div class="rcWrap"><div class="rc" id="rc"></div></div>
+      <div class="collage" id="collage"></div>
+    </div>
+    <div class="song mini" id="rPlayer"></div>
+  </div>
+  <div class="film bot"><div class="reel" id="reelB2"></div></div>
+</section>
+
+<footer id="foot"></footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
