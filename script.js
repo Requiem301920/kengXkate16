@@ -13,12 +13,12 @@ const CONFIG = {
     code: "0616",
     title: "Enter a passcode",
     hint: "You know the date ;)",
-    photo: "./Photos/lock.jpg",   // Cinnamoroll. Must match the real file name exactly
+    photo: "Photos/lock.jpg",   // Cinnamoroll. Must match the real file name exactly
     wrong: "Not quite, try again",
     right: "Yayyy, it's you!!"
   },
   hero: {
-    photo: "./Photos/hero.jpg",
+    photo: "Photos/hero.jpg",
     title: "What a year !",
     text: "You are my greatest plot twist that I never saw coming. Thank you for understanding and loving me. Excited nakoo 2027 loveeeee. LESSSSGOOOOOOO",
     cue: "2026 recap baby",
@@ -247,11 +247,11 @@ const CONFIG = {
     subtitle: "Order for two, 2026",
     orderNo: "ORDER #0616",
     table: "TABLE FOR 2",
-    collageTitle: "Keng & Kate 2026",                      // handwritten title on the photo board
+    collageTitle: "Keng & Kai 2026",                      // handwritten title on the photo board
     captions: ["You are Loved Kate , You are appreciated", "miraa and maii !!!", "matmat x kai", "06-16-26"],  // small typewriter captions on the board
-    photo: "photos/receipt.jpg",      // the big one
+    photo: "Photos/receipt.jpg",      // the big one
     // the board always uses 1 big photo (photo above) + 15 small ones: photos/receipt/1.jpg ... 15.jpg
-    galleryFolder: "photos/receipt/",
+    galleryFolder: "Photos/receipt/",
     song: "receipt.mp3",
     songTitle: "Risk it all",
     items: [  // name = what you did or where you went, date = shown as the "price"
@@ -324,7 +324,7 @@ function buildReel(el) {
   let half = [];
   while (half.length < 16) half = half.concat(frames);
   const all = half.concat(half);
-  el.innerHTML = all.map(i => `<div class="fr"><img alt="" src="photos/film/${i}${CONFIG.photoExt}"></div>`).join("");
+  el.innerHTML = all.map(i => `<div class="fr"><img alt="" src="Photos/film/${i}${CONFIG.photoExt}"></div>`).join("");
   el.querySelectorAll("img").forEach(imgFallback);
 }
 buildReel($("reelT"));
@@ -423,7 +423,7 @@ function show(m) {
   $("discLab").innerHTML = NAMES[m].slice(0, 3).toUpperCase() + "<br>2026";
   [...$("ring").children].forEach((s, i) => s.classList.toggle("on", i === m));
   $("pics").innerHTML = Array.from({ length: c.photos }, (_, i) =>
-    `<div class="pol" style="--r:${[-2, 1.5, -1, 2, -1.5, 1][i % 6]}deg"><img alt="${NAMES[m]} photo ${i + 1}" src="photos/${key}/${i + 1}${CONFIG.photoExt}"></div>`).join("");
+    `<div class="pol" style="--r:${[-2, 1.5, -1, 2, -1.5, 1][i % 6]}deg"><img alt="${NAMES[m]} photo ${i + 1}" src="Photos/${key}/${i + 1}${CONFIG.photoExt}"></div>`).join("");
   $("pics").querySelectorAll("img").forEach(imgFallback);
   [...$("tabs").children].forEach((b, i) => b.classList.toggle("on", i === m));
   $("prev").style.visibility = m === 0 ? "hidden" : "visible";
